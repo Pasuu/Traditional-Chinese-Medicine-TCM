@@ -10,7 +10,8 @@
   <a href="https://github.com/Pasuu/Traditional-Chinese-Medicine-TCM/releases/latest">下载最新版 APK</a> ·
   <a href="CHANGELOG.md">更新记录</a> ·
   <a href="LICENSE">许可证</a> ·
-  <a href="https://github.com/Pasuu/Traditional-Chinese-Medicine-TCM/issues">提问 / 反馈</a>
+  <a href="https://github.com/Pasuu/Traditional-Chinese-Medicine-TCM/issues">提问 / 反馈</a> ·
+  <a href="#赞助">赞助</a>
 </p>
 
 ## 这是什么
@@ -95,6 +96,15 @@
 - 南医题库为学校内部题，与教材冲突时以教材为准并在题面注明。
 - 仿真题为按考点题型手写，明确标注仿真，不照搬未授权习题集原题。
 - 药材与舌诊图片为开放许可来源，逐张标注作者与许可；经络 3D 模型源自 Acu361（CC BY-SA 4.0，含 Z-Anatomy / BodyParts3D 数据），署名见软件内页脚。
+
+## 赞助
+
+软件免费使用。如果它帮到了你，欢迎扫码请作者喝杯奶茶，纯自愿，不换任何权益，赞不赞助功能都一样。
+
+<p align="center">
+  <img src="assets/wechat-reward.png" width="260" alt="微信赞赏码" /><br/>
+  微信赞赏码
+</p>
 
 ## 许可证
 
