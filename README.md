@@ -89,6 +89,7 @@
 
 - GitHub：[Issues](https://github.com/Pasuu/Traditional-Chinese-Medicine-TCM/issues)
 - QQ 反馈群：1134184028（软件主页「提问 / 反馈」可一键复制群号）
+- 邮箱：[206487905@qq.com](mailto:206487905@qq.com)
 
 ## 内容说明
 
